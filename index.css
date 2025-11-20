@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    padding:0;
+    font-family: monospace;
+    background-color: #1e1e1e;
+    color: #e5e5e5;
+    height: 100vh;
+}
+
+.wrapper {
+    position: relative;
+    width:100vw;
+    height:100vh;
+}
+
+header {
+    background-color: black;
+    height:60px;
+    width:100%;
+    position:absolute;
+    top:0;
+    left:0;
+}
+.status {
+    position:absolute;
+    left:50%;
+    top:0;
+    height:100%;
+    transform: translate(-50%, 0%);
+    text-align: center;
+    align-items:center;
+    justify-content: center;
+    vertical-align: middle;
+    display:flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap:0;
+}
+.status p {
+    margin:0;
+
+}
+header h2 {
+    margin-left: 20px;
+}
+
+.message {
+    background-color: #2a2a2a;
+    padding: 6px 10px;
+    border-radius: 4px;
+    max-width: 70%;
+}
+
+main {
+    position:absolute;
+    width:100%;
+    top:60px;
+    height:calc(100% - 60px - 50px - 20px);
+    display:flex;
+    flex-direction: column;
+    justify-content: end;
+    flex-wrap: nowrap;
+    overflow-y: auto;
+}
+
+.message {
+    min-height: 65px;
+    max-width: 100%;
+    width:fit-content;
+    margin: 10px;
+    margin-top: 0;
+    display: flex;
+    align-items:center;
+    border:none;
+    border-radius: 0;
+}
+.messageContent {
+    height:100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    margin-right: 10px;
+}
+.messageContent * {
+    margin: 0;
+    margin-right: 10px;
+}
+.username {
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.messageText {
+    font-weight:normal;
+    font-size: 17.5px;
+}
+
+.pfp {
+    margin-top: 5px;
+    aspect-ratio: 1;
+    height:55px;
+    width:55px;
+    align-self: baseline;
+    vertical-align: top;
+    margin-right: 10px;
+}
+
+.typing {
+    margin-left: 40px;
+    font-style: italic;
+    color: #888;
+}
+
+.input-bar {    
+    position:absolute;
+    width:calc(100vw - 20px);
+    min-height:50px;
+    bottom:0;
+    z-index: 2;
+    padding: 10px;
+    background-color: #111;
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    padding: 6px;
+    background-color: #222;
+    border: none;
+    color: white;
+    font-family: monospace;
+    font-weight:normal;
+    font-size: 17.5px;
+}
+
+input:focus {
+    outline: none;
+}
+
+button {
+    background-color: #444;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-family: monospace;
+    font-weight:normal;
+    font-size: 17.5px;
+}
+
+button:hover {
+    background-color: #555;
+}
